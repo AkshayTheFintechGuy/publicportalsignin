@@ -1,0 +1,31 @@
+{
+  "name": "loginbased",
+  "version": "1.0.0",
+  "description": "Public request portal MVP with GitHub sign-in.",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack",
+    "dev:mobile": "next dev --webpack -H 0.0.0.0",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "next": "^16.2.9",
+    "next-auth": "^4.24.14",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.2",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "^9.39.4",
+    "eslint-config-next": "^16.2.9",
+    "typescript": "^6.0.3"
+  }
+}
